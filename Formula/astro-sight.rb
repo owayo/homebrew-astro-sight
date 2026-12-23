@@ -4,18 +4,18 @@ class AstroSight < Formula
   license "MIT"
 
   on_macos do
-    url "https://github.com/owayo/astro-sight/releases/download/v26.12.110/astro-sight-26.12.110-aarch64-apple-darwin.tar.gz"
-    sha256 "98aeb9e7863c05b9bfd8bdc3756c32c5098d2f7982932b5fe75840a245a05c33"
+    url "https://github.com/owayo/astro-sight/releases/download/v26.12.111/astro-sight-26.12.111-aarch64-apple-darwin.tar.gz"
+    sha256 "dbe79f0cdd15115eb8d4f64700110d84a224fd0b5ea25ff2446b25e133a75b23"
     depends_on arch: :arm64
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/owayo/astro-sight/releases/download/v26.12.110/astro-sight-26.12.110-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "168f6ddbda85b968e6193d2c63d01e635b7ebc8b19a0162371891318971c8925"
+      url "https://github.com/owayo/astro-sight/releases/download/v26.12.111/astro-sight-26.12.111-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f8b7309e5d8d5b5e363bfb5b071c184972475396bd899fd7998e8b012659a163"
     else
-      url "https://github.com/owayo/astro-sight/releases/download/v26.12.110/astro-sight-26.12.110-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "057924c5ec80839a62d6c6ec1e5d91d92bba8e7f40e07fd937531c2096afeb50"
+      url "https://github.com/owayo/astro-sight/releases/download/v26.12.111/astro-sight-26.12.111-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1d9854854a3764d849415b7dae8f5523eafaa6fdbb1b538d59cf7a025f2e33db"
     end
   end
 
